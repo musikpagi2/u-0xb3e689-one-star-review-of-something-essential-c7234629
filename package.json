@@ -1,0 +1,1 @@
+{"description":"A deadpan one-star review of the sun, filed in earnest against a thing that cannot be fixed.","license":"MIT","main":"main.ts","name":"one-star-review-of-something-essential","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
